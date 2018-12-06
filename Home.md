@@ -4,6 +4,7 @@ Welcome to the YPWaveView wiki!
 *   Add a listener that is listening progress.
 *   Add a method that get the progress value.
 *   Add a method that get the max value.
+*   Add the shape-padding that is space between the shape and the border.
 
 
 # release 1.0.2:
